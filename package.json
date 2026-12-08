@@ -78,6 +78,6 @@
       "include": "build/installer.nsh"
     }
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": "https://github.com/tarunabhdutta/calm-path"
 }

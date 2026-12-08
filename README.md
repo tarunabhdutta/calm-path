@@ -89,5 +89,5 @@ anything.** Use it after a doctor has checked your symptoms, and alongside their
 - **Low mood or thoughts of self-harm:** talk to a doctor or a helpline (India: **Tele-MANAS 14416**, free, 24×7).
 
 ## Licence
-Copyright © 2026 Tarunabh Dutta. **All rights reserved** from v1.4.0 onwards; see [LICENSE](LICENSE).
+The code is open source under the [MIT licence](LICENSE). Programme text, audio, pictures, names and characters are not covered; see [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
 Third-party components: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

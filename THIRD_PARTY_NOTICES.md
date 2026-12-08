@@ -1,6 +1,6 @@
 # Third-party notices
 
-Calm Path is original work © Tarunabh Dutta, all rights reserved. It is built with these open-source
+Calm Path is original work © Tarunabh Dutta; the code is MIT licensed, with exceptions listed in ASSETS-LICENSE.md. It is built with these open-source
 components, each used under its own licence. All of them permit commercial use.
 
 | Component | Use | Licence |
